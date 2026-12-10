@@ -1,3 +1,11 @@
+## Minecraft 26.4 — 1.1.1+26.4
+
+Keeps editable text, signing, and three movable, resizable illustrations per page. Uses reloadable texture providers.
+
+Requires Java 25, Fabric Loader 0.20.1+, and Fabric API 0.169.3+26.4 for Minecraft 26.4.
+
+[Download the 26.4 JAR](releases/illustratedbooks-1.1.1+26.4.jar?raw=true).
+
 # Illustrated Books 1.0.0
 
 Create books with PNG illustrations up to 4096 × 4096 and editable text.
